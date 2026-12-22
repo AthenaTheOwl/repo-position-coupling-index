@@ -1,4 +1,4 @@
-# AGENTS.md — repo-position-coupling-index
+# AGENTS.md: repo-position-coupling-index
 
 Operating contract for AI agents in this repo. Same conventions as the
 rest of the portfolio.

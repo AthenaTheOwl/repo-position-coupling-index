@@ -1,4 +1,4 @@
-# Spec 0002 - Tasks
+# Spec 0002: Tasks
 
 - [x] Create `pyproject.toml` with package metadata and uv dependency groups (R-RPC-011).
 - [x] Create Pydantic runtime models (R-RPC-012).

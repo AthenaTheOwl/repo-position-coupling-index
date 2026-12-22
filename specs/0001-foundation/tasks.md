@@ -1,8 +1,8 @@
-# Spec 0001 — Tasks
+# Spec 0001: Tasks
 
 Ordered for the first 2-3 PRs.
 
-## PR 1 — schemas and config
+## PR 1: schemas and config
 
 - [ ] Write `schemas/coupling_row.schema.json` (R-RPC-002).
 - [ ] Write `schemas/coupling_index.schema.json` (R-RPC-003).
@@ -12,7 +12,7 @@ Ordered for the first 2-3 PRs.
 - [ ] Write `examples/2026-M07-EXAMPLE.md` (R-RPC-007).
 - [ ] Write `tests/test_schemas.py`.
 
-## PR 2 — flagger and render
+## PR 2: flagger and render
 
 - [ ] Write `src/coupling/flagger.py` (the five rules from
       R-RPC-004).
@@ -23,7 +23,7 @@ Ordered for the first 2-3 PRs.
 - [ ] Write `tests/test_render_roundtrip.py`.
 - [ ] CLI wires `coupling flag`, `coupling render`, `coupling diff`.
 
-## PR 3 — gates and the first real monthly index
+## PR 3: gates and the first real monthly index
 
 - [ ] Copy `scripts/voice_lint.py` from portfolio (R-RPC-008).
 - [ ] Write `scripts/spec_check.py` (R-RPC-009).

@@ -1,7 +1,7 @@
 # repo-position-coupling-index
 
 Four investing pillars on the board this month. One of them, PILLAR-UNMAPPED-CAPITAL,
-has zero repos betting on it and exposure zero — a thesis nobody is actually building
+has zero repos betting on it and exposure zero, a thesis nobody is actually building
 toward. One repo, repo-delta, is coupled to no live pillar at all. The index is what
 notices both.
 
@@ -15,8 +15,8 @@ later when it's a sunk one.
 
 This adds them up, once a month. Each monthly report is a Markdown file with YAML front
 matter holding repo states, pillar states, and the coupling rows between them; the body
-is readable git-review output. A flagger walks the join and emits five rule types —
-`build-orphan`, `idea-orphan`, `re-thesis-repo`, `re-examine-pillar`, `hedge-fired` —
+is readable git-review output. A flagger walks the join and emits five rule types:
+`build-orphan`, `idea-orphan`, `re-thesis-repo`, `re-examine-pillar`, `hedge-fired`,
 each one a decision someone has to make on purpose. It does not crawl GitHub, infer
 causation, or import your tracker for you. It tells you where the two stories you're
 telling yourself have stopped matching.
@@ -52,7 +52,7 @@ idea-orphan   -           PILLAR-UNMAPPED-CAPITAL  Pillar has no non-orphan repo
 ```
 
 Pillars rank by live build exposure: alive repos betting on a pillar, weighted by
-confidence. The two flags at the bottom are the orphans — a repo with nothing to test,
+confidence. The two flags at the bottom are the orphans: a repo with nothing to test,
 a pillar with nobody testing it.
 
 ## Live demo
@@ -71,13 +71,13 @@ Streamlit Cloud deploy: repo `AthenaTheOwl/repo-position-coupling-index`, branch
 
 ## How it connects
 
-- [thesis-pillar-tracker](https://github.com/AthenaTheOwl/thesis-pillar-tracker) — the
+- [thesis-pillar-tracker](https://github.com/AthenaTheOwl/thesis-pillar-tracker): the
   registry that decides whether each pillar is confirming, weakening, or invalidated.
   This index links repo slugs to those pillar ids; it deliberately does not auto-import
   them, so the ids stay manual until an adapter exists.
 - [grid-silicon](https://github.com/AthenaTheOwl/grid-silicon) and the
   [starforge demos](https://github.com/AthenaTheOwl?tab=repositories&q=starforge) are
-  among the builds that show up as repo slugs on the board — the actual bets the pillars
+  among the builds that show up as repo slugs on the board, the actual bets the pillars
   are scored against.
 
 ## Install and run
