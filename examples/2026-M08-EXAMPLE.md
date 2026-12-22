@@ -56,7 +56,7 @@ couplings:
 flagged: []
 ---
 
-# Coupling Index: 2026-M08
+# Coupling Index - 2026-M08
 
 Worked diff example for tests and review.
 

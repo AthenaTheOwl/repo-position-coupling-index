@@ -59,7 +59,7 @@ flagged:
   pillar_id: PILLAR-002
 ---
 
-# Coupling Index: 2026-M07
+# Coupling Index - 2026-M07
 
 Worked example for tests and review.
 
