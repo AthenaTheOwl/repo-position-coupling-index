@@ -11,31 +11,31 @@ flagger logic yet; no renderer yet; no CLI behavior yet beyond
 
 ## Files added
 
-- `schemas/coupling_row.schema.json` — R-RPC-002. Required:
+- `schemas/coupling_row.schema.json`: R-RPC-002. Required:
   `repo_slug`, `pillar_id`, `direction` (enum), `mechanism`
   (1-3 sentences), `confidence` (enum), `created_month`.
-- `schemas/coupling_index.schema.json` — R-RPC-003. Required:
+- `schemas/coupling_index.schema.json`: R-RPC-003. Required:
   `month`, `repo_states[]`, `pillar_states[]`, `couplings[]`,
   `flagged[]`. `flagged[]` entries reference one of the five
   flag types in R-RPC-004 by enum.
 - `src/coupling/__init__.py`
-- `src/coupling/schema.py` — Pydantic mirrors.
-- `config/repos.yaml` — 4-6 placeholder repo entries using slugs
+- `src/coupling/schema.py`: Pydantic mirrors.
+- `config/repos.yaml`: 4-6 placeholder repo entries using slugs
   like `repo-alpha`, `repo-beta`, etc.
-- `config/pillars.yaml` — 3-5 placeholder pillar entries using ids
+- `config/pillars.yaml`: 3-5 placeholder pillar entries using ids
   like `PILLAR-001`, etc.
-- `examples/2026-M07-EXAMPLE.md` — R-RPC-007. Markdown body plus
+- `examples/2026-M07-EXAMPLE.md`: R-RPC-007. Markdown body plus
   YAML front matter that round-trips through coupling_index schema.
   Contains 5 couplings, one `build-orphan` flag, one
   `re-thesis-repo` flag.
-- `tests/test_schemas.py` — required-field, enum-validation, and
+- `tests/test_schemas.py`: required-field, enum-validation, and
   round-trip tests for both schemas.
-- `pyproject.toml` — `pydantic`, `pyyaml`, `jsonschema`, `pytest`,
+- `pyproject.toml`: `pydantic`, `pyyaml`, `jsonschema`, `pytest`,
   `ruff`.
 
 ## Files changed
 
-None — first PR after the scaffold.
+None (first PR after the scaffold).
 
 ## Verification
 
@@ -52,7 +52,7 @@ uv run python -c "import json, jsonschema; \
 
 ## What this PR does not do
 
-- No flagger logic (PR 2 — the five rules in R-RPC-004).
+- No flagger logic (PR 2: the five rules in R-RPC-004).
 - No renderer (PR 2).
 - No diff (PR 2).
 - No voice_lint copy (PR 3).
